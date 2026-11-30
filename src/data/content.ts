@@ -146,7 +146,7 @@ export const content: Record<Lang, Content> = {
         client: 'Для морських портів України',
         description:
           'Комплектуючі для портової перевантажувальної техніки та інфраструктури терміналів.',
-        items: ['Запчастини до кранів та перевантажувачів', 'Канати, гаки, вантажозахоплення', 'Редуктори, гальма, муфти', 'Електродвигуни та електрообладнання'],
+        items: ['Запчастини до портальних кранів серії «Ганц», «Альбатрос», «Сокіл», «Кондор», «Альбрехт»', 'Канати, гаки, вантажозахоплення, перевантажувачі', 'Редуктори, гальма, муфти', 'Електродвигуни та електрообладнання'],
       },
       {
         id: 'machine',
@@ -308,7 +308,7 @@ export const content: Record<Lang, Content> = {
         title: 'Seaports',
         client: 'For Ukrainian seaports',
         description: 'Components for port handling machinery and terminal infrastructure.',
-        items: ['Crane and handler spare parts', 'Wire ropes, hooks, lifting gear', 'Gearboxes, brakes, couplings', 'Electric motors and electrical equipment'],
+        items: ['Spare parts for Ganz, Albatros, Sokol, Kondor and Albrecht portal cranes', 'Wire ropes, hooks, lifting gear, material handlers', 'Gearboxes, brakes, couplings', 'Electric motors and electrical equipment'],
       },
       {
         id: 'machine',
